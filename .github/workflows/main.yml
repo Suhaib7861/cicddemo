@@ -1,16 +1,18 @@
-name : My CICD Pipeline in Github Actions
+name: My CICD Pipeline in Github Actions
 
 on:
   push:
-    branches: main
+    branches:
+      - main
 
-    jobs:
-        build:
-        run-on: ubuntu-latest:
-        steps:
-          -uses: actions/Checkout@v4
+jobs:
+  build:
+    runs-on: ubuntu-latest
 
-          -name: My first step
-          run:
-            echo"This is Devops suhaib shaikh"
-              uname -a 
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: My first step
+        run: |
+          echo "This is Devops Suhaib Shaikh"
+          uname -a
